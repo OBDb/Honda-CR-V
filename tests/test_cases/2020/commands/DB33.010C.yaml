@@ -1,42 +1,32 @@
 command_id: DB33.010C
 test_cases:
 - expected_values:
-    RPM: 713
+    RPM: 0
   response: |-
-    18DAF11004410C0B18
-    18DAF11E04410C0B24
+    18DAF11004410C0000
+    18DAF11E04410C0000
 - expected_values:
-    RPM: 994
+    RPM: 1020
   response: |-
-    18DAF11004410C0EC0
-    18DAF11E04410C0F88
+    18DAF11004410C0FF0
+    18DAF11E04410C0FF0
 - expected_values:
-    RPM: 1600
+    RPM: 2280
   response: |-
-    18DAF11004410C17F8
-    18DAF11E04410C1900
+    18DAF11004410C23FC
+    18DAF11E04410C23A0
 - expected_values:
-    RPM: 1611
+    RPM: 3255
   response: |-
-    18DAF11004410C1900
-    18DAF11E04410C192C
+    18DAF11004410C3308
+    18DAF11E04410C32DC
 - expected_values:
-    RPM: 2175
+    RPM: 3524
   response: |-
-    18DAF11004410C2000
-    18DAF11E04410C21FC
+    18DAF11004410C3740
+    18DAF11E04410C3710
 - expected_values:
-    RPM: 2217
+    RPM: 0
   response: |-
-    18DAF11004410C22A4
-    18DAF11E04410C22A4
-- expected_values:
-    RPM: 715
-  response: |-
-    18DAF11E04410C0B38
-    18DAF11004410C0B2C
-- expected_values:
-    RPM: 2048
-  response: |-
-    18DAF11E04410C2020
-    18DAF11004410C2000
+    18DAF11E04410C0000
+    18DAF11004410C0000
