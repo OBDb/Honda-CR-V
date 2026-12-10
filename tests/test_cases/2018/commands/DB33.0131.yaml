@@ -6,6 +6,11 @@ test_cases:
     18DAF1100441310036
     18DAF11E0441315E82
 - expected_values:
+    CLR_DIST: 24651
+  response: |-
+    18DAF11004413101FF
+    18DAF11E044131604B
+- expected_values:
     CLR_DIST: 670
   response: 18DAF110044131029E
 - expected_values:
@@ -16,11 +21,6 @@ test_cases:
 - expected_values:
     CLR_DIST: 756
   response: 18DAF11004413102F4
-- expected_values:
-    CLR_DIST: 18687
-  response: |-
-    18DAF11004413148FF
-    18DAF11E04413148FF
 - expected_values:
     CLR_DIST: 18688
   response: |-
@@ -46,3 +46,8 @@ test_cases:
   response: |-
     18DAF11E0441315E82
     18DAF1100441310036
+- expected_values:
+    CLR_DIST: 1170
+  response: |-
+    18DAF11E04413162DE
+    18DAF1100441310492
