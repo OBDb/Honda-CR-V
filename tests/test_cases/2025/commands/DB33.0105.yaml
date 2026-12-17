@@ -25,11 +25,11 @@ test_cases:
     18DAF1020341056F
     18DAF1060341056F
 - expected_values:
-    ECT: 86
+    ECT: 80
   response: |-
-    18DAF1010341057E
-    18DAF1020341057E
-    18DAF1060341057E
+    18DAF10103410578
+    18DAF10203410578
+    18DAF10603410578
 - expected_values:
     ECT: 87
   response: |-
